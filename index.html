@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ali Hamza & Zara Fatima — Qawali Night Invitation</title>
+<meta name="description" content="You are invited to the Qawali Night of Ali Hamza & Zara Fatima — Sunday, 14 February 2027, Royal Marquee, Islamabad.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Marcellus&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}html{scroll-behavior:smooth}
+body{font-family:'Cormorant Garamond',serif;background:#0a0705;color:#2b1d0e}
+#page{max-width:480px;margin:0 auto;background:#f3e7d3;box-shadow:0 0 60px #000c;overflow:hidden}
+section{position:relative;min-height:100svh;background-size:cover;background-position:center;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 28px;overflow:hidden}
+.hero{background-image:url('hero.jpg');justify-content:flex-end;padding-bottom:9vh}
+.couple{background-image:url('couple.jpg');justify-content:flex-start;padding-top:7vh}
+.couple:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,6,3,.88) 0,rgba(10,6,3,.55) 26%,transparent 46%)}
+.invite{background-image:url('invite.jpg')}.details{background-image:url('details.jpg')}.compliments{background-image:url('compliments.jpg')}
+.reveal{opacity:0;transform:translateY(26px);transition:all 1s ease}.reveal.in{opacity:1;transform:none}
+.script{font-family:'Great Vibes',cursive;font-weight:400}.gold{color:#8a650f}
+.couple .names{position:relative;z-index:2;font-family:'Great Vibes',cursive;font-size:44px;color:#fff3d6;text-shadow:0 2px 18px #000;line-height:1.25}
+.couple .sub{position:relative;z-index:2;font-family:'Cinzel',serif;letter-spacing:.34em;text-indent:.34em;font-size:15px;color:#f0d48a;margin-top:10px}
+.mono{font-family:'Cinzel',serif;font-size:34px;color:#5a3d16;margin-bottom:26px}
+.host{font-size:25px;font-weight:700}.inviteText{font-size:20px;font-style:italic;margin:14px 0 26px;color:#4a3517}
+.bigNames{font-family:'Great Vibes',cursive;font-size:43px;line-height:1.35;color:#3d2810}
+.amp{font-size:30px;margin:6px 0;color:#8a650f}
+h2.script{font-size:46px;color:#3d2810}.rule{display:flex;align-items:center;gap:12px;width:230px;margin:16px auto 26px}.rule i{flex:1;height:1px;background:#a67c14}.rule b{color:#a67c14;font-size:13px}
+.icon{font-size:27px;margin:18px 0 6px}.detail{font-size:24px;font-weight:700;line-height:1.35}.detail small{display:block;font-size:19px;font-weight:600;color:#5a4322}
+.count{display:flex;gap:10px;justify-content:center;margin:8px 0 4px}
+.count div{background:#160f08e6;border:1px solid #c9a22788;border-radius:12px;min-width:66px;padding:12px 4px;color:#f6e7bd}
+.count b{display:block;font-family:'Cinzel',serif;font-size:25px}.count span{font-family:'Cinzel',serif;font-size:10px;letter-spacing:.18em;color:#d8b45a}
+.compList{font-size:27px;font-weight:600;line-height:1.75}
+.dress{font-size:23px;line-height:1.5}.dress .script{font-size:40px}
+.btn{display:inline-block;margin-top:24px;padding:15px 36px;border-radius:40px;border:1px solid #e8cf8f;background:linear-gradient(180deg,#2a1c0d,#120b05);color:#f6e7bd;font-family:'Cinzel',serif;font-size:13px;letter-spacing:.22em;text-indent:.22em;text-decoration:none;cursor:pointer;box-shadow:0 12px 28px #0007}
+.mapSec{background:linear-gradient(180deg,#17100a,#0a0705);color:#f3e7d3;min-height:auto;padding:64px 24px 90px}
+.mapSec h2.script{color:#f0d48a}.mapSec p{font-size:21px;line-height:1.45}
+iframe.map{width:100%;height:320px;border:1px solid #c9a22766;border-radius:16px;margin-top:24px}
+.rsvp input,.rsvp select{width:100%;max-width:340px;margin-top:14px;padding:14px 16px;border-radius:12px;border:1px solid #c9a22788;background:#fff8ec;font-family:inherit;font-size:19px;color:#2b1d0e}
+.footer{padding:26px 20px 44px;text-align:center;background:#0a0705;color:#cbb27a;font-size:17px}
+.footer b{font-family:'Cinzel',serif;letter-spacing:.2em;font-size:13px;color:#f0d48a}
+/* watermark strip — same black strip as reference, Asim Digital Hub */
+#strip{position:fixed;left:0;right:0;top:68%;z-index:55;background:rgba(0,0,0,.42);color:rgba(255,255,255,.75);font-family:'Marcellus',serif;font-size:13px;letter-spacing:.06em;padding:5px 0;white-space:nowrap;overflow:hidden;pointer-events:none}
+#strip div{display:inline-block;animation:slide 22s linear infinite}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* gate doors */
+#gate{position:fixed;inset:0;z-index:70;cursor:pointer}
+.door{position:absolute;top:0;bottom:0;width:50.5%;background:url('door.jpg') center/cover no-repeat;transition:transform 1.6s cubic-bezier(.7,0,.3,1)}
+.door.l{left:0;background-position:left center}.door.r{right:0;background-position:right center}
+#gate.open .door.l{transform:translateX(-102%)}#gate.open .door.r{transform:translateX(102%)}
+#gate .tap{position:absolute;left:0;right:0;bottom:7vh;z-index:3;text-align:center}
+#gate .tap span{display:inline-block;padding:15px 42px;border-radius:40px;border:1px solid #e8cf8f;background:#120b05d9;color:#f6e7bd;font-family:'Cinzel',serif;font-size:13px;letter-spacing:.3em;text-indent:.3em;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:.6}50%{opacity:1}}
+.spark{position:absolute;width:5px;height:5px;border-radius:50%;background:#f0d48a;opacity:0;animation:rise linear infinite;pointer-events:none}
+@keyframes rise{0%{transform:translateY(20px);opacity:0}25%{opacity:.95}100%{transform:translateY(-46vh);opacity:0}}
+</style></head><body>
+<div id="gate" onclick="openGate()"><div class="door l"></div><div class="door r"></div><div class="tap"><span>TAP TO OPEN</span></div></div>
+<div id="strip"><div id="stripInner"></div></div>
+<audio id="music" src="music.mp3" loop preload="auto"></audio>
+<div id="page">
+<section class="hero"></section>
+<section class="couple"><div class="names reveal">Ali Hamza &amp; Zara Fatima's</div><div class="sub reveal">QAWALI NIGHT</div></section>
+<section class="invite"><div class="reveal"><div class="mono">A · Z</div>
+<div class="host">Mr. &amp; Mrs. Khan</div>
+<div class="inviteText">cordially invite you to the Qawali Night<br>of their beloved Son</div>
+<div class="bigNames">Ali Hamza Khan</div><div class="amp">&amp;</div><div class="bigNames">Zara Fatima</div></div></section>
+<section class="details"><div class="reveal"><h2 class="script">Please join us</h2><div class="rule"><i></i><b>◆</b><i></i></div>
+<div class="count" id="count"></div>
+<div class="icon">📅</div><div class="detail">14th February 2027<small>On Sunday</small></div>
+<div class="icon">🕖</div><div class="detail">At 7:00 PM</div>
+<div class="icon">📍</div><div class="detail">Royal Marquee<small>Main Boulevard, Islamabad</small></div></div></section>
+<section class="compliments"><div class="reveal"><h2 class="script">With Compliments</h2><div class="rule"><i></i><b>◆</b><i></i></div>
+<div class="compList">Ahmed Khan<br>Bilal Khan<br>Usman Khan<br>Hassan Khan<br>Family &amp; Friends</div></div></section>
+<section class="details"><div class="reveal dress"><span class="script">Dress code: Black</span><div class="rule"><i></i><b>◆</b><i></i></div>
+Your presence would be<br>highly appreciated<br>for us!</div></section>
+<section class="mapSec rsvp"><div class="reveal"><h2 class="script">Venue Location</h2>
+<p>Royal Marquee, Main Boulevard, Islamabad</p>
+<iframe class="map" loading="lazy" src="https://www.google.com/maps?q=Royal+Marquee+Islamabad&output=embed"></iframe>
+<a class="btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Royal+Marquee+Islamabad">OPEN IN GOOGLE MAPS</a>
+<h2 class="script" style="margin-top:56px">RSVP</h2>
+<p>Please confirm your presence</p>
+<input id="gname" placeholder="Your name">
+<select id="gattend"><option>Yes, I will attend</option><option>Sorry, I cannot attend</option></select>
+<br><button class="btn" onclick="rsvp()">SEND RSVP ON WHATSAPP</button></div></section>
+<div class="footer"><b>TEAM ASIM</b><br>Digital Invitation Cards · Asim Digital Hub</div>
+</div>
+<script>
+var stripText='Asim Digital Hub&nbsp;&nbsp;&nbsp;&nbsp;'.repeat(24);
+document.getElementById('stripInner').innerHTML=stripText+stripText;
+function openGate(){document.getElementById('gate').classList.add('open');var m=document.getElementById('music');m.play().catch(function(){});setTimeout(function(){document.getElementById('gate').style.display='none'},1700)}
+var target=new Date('2027-02-14T19:00:00+05:00').getTime();
+function tick(){var d=Math.max(0,target-Date.now());var days=Math.floor(d/864e5),h=Math.floor(d/36e5)%24,mi=Math.floor(d/6e4)%60,s=Math.floor(d/1e3)%60;
+document.getElementById('count').innerHTML=[[days,'DAYS'],[h,'HOURS'],[mi,'MINUTES'],[s,'SECONDS']].map(function(x){return '<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join('')}
+tick();setInterval(tick,1000);
+function rsvp(){var n=document.getElementById('gname').value.trim()||'Guest';var a=document.getElementById('gattend').value;
+var msg='Assalam-o-Alaikum! I am '+n+'. '+a+' — Ali Hamza & Zara Fatima Qawali Night, 14 February 2027.';
+window.open('https://wa.me/923408426817?text='+encodeURIComponent(msg),'_blank')}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.25});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+document.querySelectorAll('section').forEach(function(sec){for(var i=0;i<14;i++){var sp=document.createElement('i');sp.className='spark';sp.style.left=Math.random()*100+'%';sp.style.bottom=(Math.random()*18)+'%';sp.style.animationDuration=(4+Math.random()*5)+'s';sp.style.animationDelay=(Math.random()*5)+'s';sec.appendChild(sp)}});
+</script></body></html>
